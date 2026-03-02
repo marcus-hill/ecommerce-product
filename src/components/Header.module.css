@@ -1,0 +1,155 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  position: relative;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profileIcon {
+  max-width: 2rem;
+}
+
+.cartIcon {
+  max-width: 2rem;
+  margin-top: 0.3rem;
+  height: 1.5rem;
+}
+
+.menuIcon {
+  background: none;
+  border: none;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+.menuIcon:hover {
+  cursor: pointer;
+}
+
+.cartIconWrapper {
+  position: relative;
+}
+
+.cartButton {
+  background: none;
+  border: none;
+  outline: none;
+  position: relative;
+}
+
+.cartIconCount {
+  position: absolute;
+  top: -3px;
+  right: -2px;
+  background-color: rgb(216, 140, 0);
+  padding: 0.05rem 0.4rem;
+  text-align: center;
+  font-size: calc(12rem / 16);
+  border-radius: 15px;
+  color: white;
+}
+
+.cartButton:hover {
+  cursor: pointer;
+}
+
+.desktopNavLinks ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 1.6rem;
+}
+
+.desktopNavLinks ul li {
+  padding: 0.5rem 0;
+  font-weight: 400;
+  font-size: calc(17rem / 16);
+}
+
+.mobileNavLinks ul li:hover {
+  cursor: pointer;
+}
+
+.mobileNavLinks li button:hover {
+  cursor: pointer;
+}
+
+.desktopNavLinks li button:hover {
+  cursor: pointer;
+}
+
+.desktopNavLinks ul li button {
+  position: relative;
+  border: none;
+  background: none;
+}
+
+.desktopNavLinks ul li button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3rem; /* controls how far down the line sits */
+  width: 100%;
+  height: 5px;
+  background: orange;
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.desktopNavLinks ul li button:hover::after {
+  transform: scaleX(1);
+}
+
+.desktopMenuButton {
+  border: none;
+  outline: none;
+  background: none;
+  color: rgb(85, 85, 85);
+}
+
+.desktopNavLinks {
+  display: none;
+}
+
+.horizontalLine {
+  display: none;
+}
+
+@media (min-width: 60rem) {
+  .menuIcon {
+    display: none;
+  }
+
+  .header {
+    margin: 0 2rem;
+    padding: 2rem 2rem 1rem 2rem;
+  }
+
+  .desktopNavLinks {
+    display: inline;
+  }
+
+  .horizontalLine {
+    display: grid;
+    margin: 0.4rem 3rem 5rem 3rem;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid rgb(211, 211, 211);
+  }
+}

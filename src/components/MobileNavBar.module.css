@@ -1,0 +1,52 @@
+.mobileNavBar {
+  position: absolute;
+  min-height: 100dvh;
+  width: 70%;
+  background-color: white;
+  left: 0px;
+  top: 0px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 1.2rem;
+}
+
+.closeMenuIcon {
+  background: none;
+  border: none;
+}
+
+.closeMenuIcon:hover {
+  cursor: pointer;
+}
+
+.mobileNavLinks ul {
+  list-style-type: none;
+  padding: 0;
+  padding-top: 1rem;
+}
+
+.mobileNavLinks ul li {
+  padding: 0.5rem 0;
+  font-weight: 800;
+  font-size: calc(18rem / 16);
+}
+
+.mobileNavLinks ul li:hover {
+  cursor: pointer;
+}
+
+.menuButton {
+  background: none;
+  border: none;
+}
+
+.menuButton:hover {
+  cursor: pointer;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}

@@ -1,0 +1,100 @@
+.productGalleryDesktop {
+  display: flex;
+  flex-direction: column;
+  max-width: 33rem;
+  gap: 2rem;
+}
+
+.imageWrapper img {
+  border-radius: 15px;
+}
+
+.imageThumbnails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.imageThumbnails img {
+  /* max-width: 10rem; */
+  max-width: 7rem;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.imageThumbnails:hover {
+  cursor: pointer;
+}
+
+.thumbnailSelected {
+  border: 4px solid orange;
+}
+
+.thumbnailSelected {
+  opacity: 0.5;
+}
+
+.iconPrevious {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  width: 3rem;
+  height: 3rem;
+  transform: translateY(-50%);
+  background-color: white;
+  padding: 1rem;
+  border-radius: 30px;
+  padding-right: 20px;
+  border: none;
+}
+
+.iconPrevious:hover {
+  cursor: pointer;
+}
+
+.imageWrapper:hover {
+  cursor: pointer;
+}
+
+.iconNext {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  width: 3rem;
+  height: 3rem;
+  transform: translateY(-50%);
+  background-color: white;
+  padding: 1rem;
+  border-radius: 30px;
+  border: none;
+  padding-left: 20px;
+}
+
+.iconNext:hover {
+  cursor: pointer;
+}
+
+.imageWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.iconClose {
+  background: none;
+  border: none;
+  align-self: flex-end;
+}
+
+.iconCloseIcon {
+  margin-bottom: 1rem;
+  color: grey;
+  height: 1em;
+}
+
+.iconCloseIcon:hover {
+  color: orange;
+  cursor: pointer;
+}
